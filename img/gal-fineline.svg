@@ -1,0 +1,6 @@
+<svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg" style="background:#1a0a12">
+  <path d="M50 10 Q70 10 70 35 Q70 55 50 60 Q30 55 30 35 Q30 10 50 10Z" fill="white" opacity=".2"/>
+  <path d="M35 60 Q50 90 65 60" fill="none" stroke="white" stroke-width="2" opacity=".2"/>
+  <line x1="50" y1="60" x2="50" y2="110" stroke="white" stroke-width="2" opacity=".2"/>
+  <line x1="30" y1="85" x2="70" y2="85" stroke="white" stroke-width="2" opacity=".2"/>
+</svg>

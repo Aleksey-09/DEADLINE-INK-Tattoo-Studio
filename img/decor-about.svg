@@ -1,0 +1,6 @@
+<svg viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg" style="background:#161216">
+  <path d="M60 10 L70 40 L100 40 L78 58 L86 88 L60 70 L34 88 L42 58 L20 40 L50 40Z" fill="#c0392b" opacity=".4"/>
+  <circle cx="60" cy="110" r="30" fill="none" stroke="#c0392b" stroke-width="3" opacity=".4"/>
+  <line x1="60" y1="80" x2="60" y2="140" stroke="#c0392b" stroke-width="2" opacity=".4"/>
+  <line x1="30" y1="110" x2="90" y2="110" stroke="#c0392b" stroke-width="2" opacity=".4"/>
+</svg>
